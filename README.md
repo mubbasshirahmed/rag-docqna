@@ -51,5 +51,20 @@ User Question
 
 ---
 
-![Query Response Screenshot](images/query1.png) (images/response1.png) (images/query2.png) (images/response2.png)
+## Demo
 
+**Query example**
+
+![Query Screenshot](images/query1.png)
+
+**Grounded response with sources**
+
+![Response Screenshot](images/response1.png)
+
+**Another query**
+
+![Query Screenshot](images/query2.png)
+
+**Another grounded response**
+
+![Response Screenshot](images/response2.png)
