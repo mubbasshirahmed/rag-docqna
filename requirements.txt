@@ -1,0 +1,21 @@
+# Core
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+pydantic==2.7.4
+pydantic-settings==2.4.0
+python-multipart==0.0.6
+
+# LangChain - Latest stable versions
+langchain==0.3.12
+langchain-openai==0.2.14
+langchain-community==0.3.12
+langchain-core==0.3.27
+langchain-text-splitters==0.3.4
+
+# OpenAI
+openai==1.58.1
+
+# Vector & PDF
+faiss-cpu==1.7.4
+pypdf==3.17.4
